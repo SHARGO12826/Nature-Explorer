@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Explorer</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        body{
+            background: linear-gradient(to right, #d4fc79, #96e6a1);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .header{
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+            background: rgba(0,100,0,0.7);
+            margin-bottom: 30px;
+        }
+
+        .header h1{
+            font-size: 45px;
+            font-weight: bold;
+        }
+
+        .header p{
+            font-size: 20px;
+        }
+
+        .card{
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.4s;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+
+        .card:hover{
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+
+        .card img{
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-title{
+            color: #2e8b57;
+            font-weight: bold;
+        }
+
+        .btn-success{
+            border-radius: 25px;
+        }
+
+        footer{
+            background: #14532d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>🌿 Welcome to Nature Explorer 🌿</h1>
+        <p>Discover the beauty of forests, rivers, and mountains.</p>
+    </div>
+
+    <!-- Cards -->
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="rr.png" class="card-img-top" alt="Forest Adventure">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">🌳 Forest Adventure</h4>
+                        <p class="card-text">
+                            Explore lush green forests, enjoy wildlife, and discover hidden natural treasures.
+                        </p>
+                        <a href="#" class="btn btn-success">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="asd.png" class="card-img-top" alt="River Journey">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">🌊 River Journey</h4>
+                        <p class="card-text">
+                            Experience peaceful rivers that provide life, beauty, and unforgettable adventures.
+                        </p>
+                        <a href="#" class="btn btn-success">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="Screenshot 2026-06-30 203823.png" class="card-img-top" alt="Mountain View">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">⛰️ Mountain View</h4>
+                        <p class="card-text">
+                            Enjoy breathtaking mountain landscapes and discover unique ecosystems.
+                        </p>
+                        <a href="#" class="btn btn-success">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Nature Explorer | Explore • Learn • Protect Nature</p>
+    </footer>
+
+</body>
+</html>
